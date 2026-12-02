@@ -47,11 +47,6 @@ disableKinds = ["taxonomy", "term"]
   weight = 3
 
 [[menus.main]]
-  name = "Investigations"
-  url = "investigations.html"
-  weight = 4
-
-[[menus.main]]
   name = "CA State Laws"
   url = "calaws.html"
-  weight = 5
+  weight = 4
