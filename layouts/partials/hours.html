@@ -15,7 +15,7 @@
   var month = 11;
   var day = 1;
   // CHANGE ABOVE THIS
-  var cutoff = new Date(year, month + 1, day);
+  var cutoff = new Date(year, month - 1, day);
   if (new Date() < cutoff) {
     var notice = document.getElementById("notice");
     if (notice) notice.style.display = "block";
